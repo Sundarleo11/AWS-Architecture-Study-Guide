@@ -1,7 +1,24 @@
 # Skill Builder — AWS Solutions Architect
 
-A structured collection of AWS study notes for Solutions Architect exam preparation
-and practical reference.
+A structured collection of AWS study notes for Solutions Architect exam preparation and practical reference.
+
+## Repository structure
+
+```text
+00-study-guides/
+01-foundations/
+02-governance/
+03-security/
+04-networking/
+05-compute/
+06-storage/
+07-database/
+08-serverless/
+09-migration/
+10-disaster-recovery/
+11-multi-account/
+assets/
+```
 
 ## Study areas
 
@@ -24,8 +41,4 @@ and practical reference.
 
 Images used by the Markdown study notes are stored in [assets/images](./assets/images/).
 
-## Document naming
 
-- Markdown guides use lowercase names with hyphens.
-- Domain folders use numbered prefixes to indicate a recommended study order.
-- Word documents in the domain folders are supporting references.
