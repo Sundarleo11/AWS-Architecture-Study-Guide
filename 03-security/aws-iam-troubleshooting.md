@@ -1,18 +1,4 @@
 # AWS IAM Troubleshooting
-## SAP-C02 Exam Revision README
-
-> **Target exam:** AWS Certified Solutions Architect – Professional (SAP-C02)
->
-> **Course:** AWS Identity and Access Management (IAM) - Troubleshooting
->
-> **Course duration:** 1 hour
->
-> **Level:** Intermediate
->
-> **Focus:** IAM access problems, policy evaluation, troubleshooting methodology, diagnostic information, CloudTrail, Access Analyzer, STS, cross-account access, and effective support-case investigation.
-
----
-
 # 1. Exam Focus
 
 For SAP-C02, IAM troubleshooting is less about memorizing commands and more about identifying **why an authorization request was denied**.

@@ -1,18 +1,4 @@
 # AWS Architecture Patterns – Application Runtime Optimization
-## SAP-C02 Exam Revision README
-
-> **Target exam:** AWS Certified Solutions Architect – Professional (SAP-C02)
->
-> **Course:** Architecture Patterns - Application Runtime Optimization
->
-> **Course duration:** 40 minutes
->
-> **Level:** Advanced
->
-> **Focus:** GenAI runtime performance, inference optimization, model selection, Amazon Bedrock, SageMaker, Inferentia2, Trainium, quantization, token optimization, caching, scaling, latency, throughput, and cost/performance trade-offs.
-
----
-
 # 1. Exam Focus
 
 SAP-C02 optimization questions are usually scenario-based.

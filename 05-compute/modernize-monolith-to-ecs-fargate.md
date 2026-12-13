@@ -1,14 +1,4 @@
 # Modernize a Monolith to Amazon ECS and AWS Fargate Using Application Discovery
-## SAP-C02 Exam Revision README
-
-> **Course:** Modernize a monolith to ECS and Fargate using Application Discovery  
-> **Duration:** 50 minutes | **Level:** Intermediate  
-> **Exam target:** AWS Certified Solutions Architect – Professional (SAP-C02)
-
-> **Important current-service note:** AWS Application Discovery Service stopped accepting new customers on November 7, 2025. Existing customers can continue ongoing projects, while AWS recommends AWS Transform for new discovery projects. This README preserves the course concepts because they remain highly relevant to SAP-C02 migration/discovery questions. citeturn0search0turn0search2
-
----
-
 # 1. Core Idea
 
 The course focuses on moving a **monolithic application** from an existing environment into:

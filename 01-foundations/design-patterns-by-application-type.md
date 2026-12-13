@@ -1,16 +1,4 @@
 # Architecture Patterns – Design Patterns by Application Type
-## SAP-C02 Exam Revision README
-
-> **Course:** Architecture Patterns - Design Patterns by Application Type
->
-> **Duration:** 2 hours | **Level:** Advanced
->
-> **Exam target:** AWS Certified Solutions Architect – Professional (SAP-C02)
-
-AWS describes SAP-C02 as an exam focused on designing optimized AWS solutions using the AWS Well-Architected Framework. The current exam has four domains: Organizational Complexity (26%), New Solutions (29%), Continuous Improvement (25%), and Migration/Modernization (20%). Application-type patterns are especially useful for reasoning about security, reliability, performance, cost, decoupling, and deployment trade-offs. citeturn0search1turn0search10
-
----
-
 # 1. Core Idea
 
 Different GenAI applications need different architectures.

@@ -1,18 +1,4 @@
 # AWS Elastic Disaster Recovery – A Technical Introduction
-## SAP-C02 Exam Revision README
-
-> **Target exam:** AWS Certified Solutions Architect – Professional (SAP-C02)
->
-> **Course:** AWS Elastic Disaster Recovery – A Technical Introduction
->
-> **Duration:** 1 hour 30 minutes
->
-> **Level:** Intermediate
->
-> **Focus:** AWS DRS architecture, source-server replication, staging areas, launch settings, recovery readiness, failover, failback, recovery testing, monitoring, networking, security, RTO/RPO, and enterprise DR design.
-
----
-
 # 1. SAP-C02 Exam Focus
 
 This course goes deeper into **how AWS Elastic Disaster Recovery (AWS DRS) is implemented and operated**.

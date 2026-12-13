@@ -1,18 +1,4 @@
 # Architecture Patterns – Scalability and Performance
-## SAP-C02 Exam Revision README
-
-> **Target exam:** AWS Certified Solutions Architect – Professional (SAP-C02)
->
-> **Course:** Architecture Patterns – Scalability and Performance
->
-> **Duration:** 15 minutes
->
-> **Level:** Advanced
->
-> **Focus:** Generative AI scalability, inference performance, model size, memory, latency, throughput, Amazon Bedrock, Amazon SageMaker AI, Inferentia2, Trainium, quantization, model optimization, autoscaling, and cost/performance trade-offs.
-
----
-
 # 1. SAP-C02 Exam Focus
 
 Generative AI workloads can be much more demanding than traditional application workloads because foundation models may have billions of parameters and require substantial compute and memory.
