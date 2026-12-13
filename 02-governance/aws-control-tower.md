@@ -1,18 +1,4 @@
 # AWS Control Tower – Enterprise-Scale Governance
-## SAP-C02 Exam Revision README
-
-> **Target exam:** AWS Certified Solutions Architect – Professional (SAP-C02)
->
-> **Course:** Tailoring Your Cloud Foundation: Customizing Control Tower for Your Business Needs
->
-> **Course duration:** 2 hours
->
-> **Level:** Advanced
->
-> **Focus:** AWS Control Tower, AWS Organizations, Landing Zones, Account Factory, AFT, CfCT, guardrails, multi-account governance, automation, customization, scalability, and troubleshooting.
-
----
-
 # 1. Exam Focus
 
 This topic is highly relevant to SAP-C02 because enterprise AWS architectures commonly require:

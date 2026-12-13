@@ -1,18 +1,4 @@
 # Architecture Patterns – Architecture Components
-## SAP-C02 Exam Revision README
-
-> **Target:** AWS Certified Solutions Architect – Professional (SAP-C02)
->
-> **Course:** Architecture Patterns - Architecture Components
->
-> **Duration:** 2 hours
->
-> **Level:** Advanced
->
-> **Theme:** Designing GenAI applications as modular, evolvable systems rather than simple API integrations.
-
----
-
 # 1. SAP-C02 Core Idea
 
 The most important lesson is:

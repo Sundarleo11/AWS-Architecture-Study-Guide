@@ -1,18 +1,4 @@
 # Architecture Patterns – Other Optimizations
-## SAP-C02 Exam Revision README
-
-> **Target exam:** AWS Certified Solutions Architect – Professional (SAP-C02)
->
-> **Course:** Architecture Patterns – Other Optimizations
->
-> **Duration:** 20 minutes
->
-> **Level:** Advanced
->
-> **Focus:** Complementary Generative AI inference optimization techniques beyond model selection, quantization, parallelization, and distillation. Focus on latency, responsiveness, throughput, resource utilization, caching, batching, prompt optimization, speculative decoding, scaling, and cost/performance trade-offs.
-
----
-
 # 1. SAP-C02 Exam Focus
 
 GenAI optimization is not only about selecting a smaller model.

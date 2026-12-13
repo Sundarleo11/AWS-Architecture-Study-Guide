@@ -1,14 +1,4 @@
 # AWS Multi-Tenant SaaS + ABAC + IAM
-## SAP-C02 Exam Revision README
-
-> **Target exam:** AWS Certified Solutions Architect – Professional (SAP-C02)
->
-> **Topic:** Secure and Scalable Multi-Tenant SaaS Solutions using ABAC and IAM
->
-> **Focus:** Tenant isolation, data segregation, identity management, ABAC policies, SaaS authorization, monitoring, and compliance
-
----
-
 # 1. Exam Focus
 
 This topic is highly relevant to SAP-C02 because it combines:

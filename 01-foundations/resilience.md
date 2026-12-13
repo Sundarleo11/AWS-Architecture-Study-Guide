@@ -1,18 +1,4 @@
 # AWS Architecture Patterns – Resilience
-## SAP-C02 Exam Revision README
-
-> **Target exam:** AWS Certified Solutions Architect – Professional (SAP-C02)
->
-> **Course:** Architecture Patterns - Resilience
->
-> **Course duration:** 40 minutes
->
-> **Level:** Advanced
->
-> **Focus:** Resilient architecture, failure isolation, high availability, disaster recovery, retries, queues, graceful degradation, observability, and applying established reliability patterns to Generative AI workloads.
-
----
-
 # 1. Exam Focus
 
 SAP-C02 resilience questions are usually scenario-based.

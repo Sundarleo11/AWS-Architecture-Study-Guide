@@ -1,12 +1,4 @@
 # Design Patterns for AWS Step Functions
-## SAP-C02 Exam Revision README
-
-> **Course:** Design Patterns for AWS Step Functions  
-> **Duration:** 1h 30m | **Level:** Advanced  
-> **Exam target:** AWS Certified Solutions Architect – Professional (SAP-C02)
-
----
-
 # 1. Core Concept
 
 AWS Step Functions is a managed workflow orchestration service.

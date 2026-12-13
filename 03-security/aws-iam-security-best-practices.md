@@ -1,37 +1,4 @@
 # AWS PartnerCast – IAM Security Best Practices
-## SAP-C02 Exam Revision README
-
-> **Target exam:** AWS Certified Solutions Architect – Professional (SAP-C02)
->
-> **Source topic:** AWS PartnerCast – Security Series Kick-off – IAM Security Best Practices – Technical
->
-> **Course duration:** 1h 30m
->
-> **Level:** Fundamental
-
----
-
-## 1. Exam Focus
-
-For SAP-C02, IAM questions commonly test secure access design across:
-
-- Multiple AWS accounts
-- AWS Organizations
-- Human users
-- Applications and workloads
-- Cross-account access
-- Temporary credentials
-- Least privilege
-- Centralized identity
-- Policy evaluation
-- Security guardrails
-
-### Golden principle
-
-**Grant only the permissions required, to the required principal, for the required resource, for the required period of time.**
-
----
-
 # 2. IAM Users
 
 IAM users represent identities with long-term AWS credentials.
